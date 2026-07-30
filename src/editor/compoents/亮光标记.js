@@ -7,7 +7,7 @@ export default {
     label: '亮光标记',
     create: function (storage, { scene }) {
         const circlePlane = new THREE.PlaneGeometry(6, 6)
-        const circleTexture = new THREE.TextureLoader().load(`https://z2586300277.github.io/3d-file-server/` + 'images/channels/label.png')
+        const circleTexture = new THREE.TextureLoader().load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + 'images/channels/label.png')
         const circleMaterial = new THREE.MeshBasicMaterial({
             color: 0xffffff,
             map: circleTexture,
@@ -25,7 +25,7 @@ export default {
             repeat: -1
         })
 
-        const lightPillarTexture = new THREE.TextureLoader().load(`https://z2586300277.github.io/3d-file-server/` + 'images/channels/light_column.png')
+        const lightPillarTexture = new THREE.TextureLoader().load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + 'images/channels/light_column.png')
         const lightPillarGeometry = new THREE.PlaneGeometry(3, 20)
         const lightPillarMaterial = new THREE.MeshBasicMaterial({
             color: 0xffffff,

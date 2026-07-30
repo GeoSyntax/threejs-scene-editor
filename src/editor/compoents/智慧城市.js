@@ -119,7 +119,7 @@ export default {
 
         return new Promise(resolve => {
 
-            new GLTFLoader().load(`https://z2586300277.github.io/3d-file-server/` + 'models/whitebuild.glb', (gltf) => {
+            new GLTFLoader().load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + 'models/whitebuild.glb', (gltf) => {
                 const model = gltf.scene;
                 model.scale.multiplyScalar(300);
                 const bounds = new THREE.Box3().setFromObject(model);

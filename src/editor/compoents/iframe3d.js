@@ -19,7 +19,7 @@ export default {
             params.height = storage.height;
             trans = false
         }
-        else params.url = window.prompt('请输入iframe的URL', 'https://z2586300277.github.io');
+        else params.url = window.prompt('请输入iframe的URL', 'https://threejs.org/');
 
         const container = document.createElement("div");
         const iframe = document.createElement("iframe");

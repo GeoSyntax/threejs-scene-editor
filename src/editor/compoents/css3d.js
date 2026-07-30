@@ -13,7 +13,7 @@ export default {
 
         // 设置随机图片
         const img = document.createElement("img");
-        img.src = `${import.meta.env.BASE_URL}site.png`
+        img.src = `${import.meta.env.BASE_URL}scene-editor-mark.png`
         img.style.width = "60px";
         img.style.pointerEvents = "auto";
         img.style.height = "60px";

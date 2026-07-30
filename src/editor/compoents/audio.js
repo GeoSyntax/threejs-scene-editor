@@ -309,7 +309,7 @@ const create = (_, { scene }) => {
     const play = () => {
         const listener = new THREE.AudioListener();
         const audio = new THREE.Audio(listener);
-        const file = `https://z2586300277.github.io/3d-file-server/` + "files/audio/Avicii-WeBurn.mp3";
+        const file = `https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + "files/audio/Avicii-WeBurn.mp3";
         mediaElement = new Audio(file);
         mediaElement.crossOrigin = "crossOrigin";
         mediaElement.play();

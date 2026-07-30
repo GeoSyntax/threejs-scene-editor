@@ -208,7 +208,7 @@ export default {
 
         // 加载纹理
         const textureLoader = new THREE.TextureLoader();
-        textureLoader.load(`https://z2586300277.github.io/three-cesium-examples/` + 'files/images/fire.png', (texture) => {
+        textureLoader.load(`https://geosyntax.github.io/threejs-scene-assets/three-cesium-examples/` + 'files/images/fire.png', (texture) => {
             fire.setTexture(texture);
         });
         // 添加更新监听器

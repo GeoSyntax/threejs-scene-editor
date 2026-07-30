@@ -12,7 +12,7 @@ export default {
         // 调用window.输入框获取用户输入的URL
         let url = ''
         if(storage?.url) url = storage.url
-        else url = window.prompt('请输入3dtiles模型的URL', `https://z2586300277.github.io/3d-file-server/` + '3dtiles/house/tileset.json')
+        else url = window.prompt('请输入3dtiles模型的URL', `https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + '3dtiles/house/tileset.json')
         if (!url) return
 
         const tilesRenderer = new TilesRenderer(url)

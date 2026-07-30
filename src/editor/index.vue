@@ -37,7 +37,7 @@
           </el-dialog>
         </div>
         <div class="title" aria-label="当前场景">
-          <img class="logo" src="/site.png" alt="logo" width="18px" height="18px">
+          <img class="logo" :src="projectMarkUrl" alt="Scene editor logo" width="18px" height="18px">
           <span class="product-name">Three.js 场景编辑器</span>
           <span class="scene-name">{{ dataCores.sceneName || '未命名场景' }}</span>
         </div>
@@ -217,6 +217,7 @@ if (route.query.sceneName) {
 }
 
 const rightPanel = ref(null)
+const projectMarkUrl = `${import.meta.env.BASE_URL}scene-editor-mark.png`
 const dialogVisible = ref(false);
 const inputSceneName = ref('');
 const currentMode = ref('平移')

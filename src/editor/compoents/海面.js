@@ -12,7 +12,7 @@ export default {
             {
                 textureWidth: 512,
                 textureHeight: 512,
-                waterNormals: new THREE.TextureLoader().load(  `https://z2586300277.github.io/3d-file-server/` +  '/images/texture/waternormals.jpg', function (texture) {
+                waterNormals: new THREE.TextureLoader().load(  `https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` +  'images/texture/waternormals.jpg', function (texture) {
                   
                     texture.wrapS = texture.wrapT = THREE.RepeatWrapping;
         

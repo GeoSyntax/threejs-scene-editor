@@ -13,12 +13,12 @@ window.editorJsons = [
 
 // Public demo assets used by the online model importer.
 window.models = [
-  'https://z2586300277.github.io/three-editor/dist/files/resource/datacenter.glb',
-  'https://z2586300277.github.io/3d-file-server/files/model/elegant.glb',
-  'https://z2586300277.github.io/3d-file-server/models/modern_city.glb',
-  'https://z2586300277.github.io/3d-file-server/models/glb/computer.glb',
-  'https://z2586300277.github.io/3d-file-server/models/glb/robot.glb',
-  'https://z2586300277.github.io/three-editor/dist/files/resource/LittlestTokyo.glb',
-  'https://z2586300277.github.io/three-editor/dist/files/resource/Soldier.glb',
-  'https://z2586300277.github.io/three-editor/dist/files/resource/Fox.glb',
+  'https://geosyntax.github.io/threejs-scene-assets/three-editor/dist/files/resource/datacenter.glb',
+  'https://geosyntax.github.io/threejs-scene-assets/3d-file-server/files/model/elegant.glb',
+  'https://geosyntax.github.io/threejs-scene-assets/3d-file-server/models/modern_city.glb',
+  'https://geosyntax.github.io/threejs-scene-assets/3d-file-server/models/glb/computer.glb',
+  'https://geosyntax.github.io/threejs-scene-assets/3d-file-server/models/glb/robot.glb',
+  'https://geosyntax.github.io/threejs-scene-assets/three-editor/dist/files/resource/LittlestTokyo.glb',
+  'https://geosyntax.github.io/threejs-scene-assets/three-editor/dist/files/resource/Soldier.glb',
+  'https://geosyntax.github.io/threejs-scene-assets/three-editor/dist/files/resource/Fox.glb',
 ]

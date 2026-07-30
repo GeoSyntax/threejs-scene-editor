@@ -60,7 +60,7 @@ export default {
                 this.geometry.setDrawRange(0, 0);
                 this.material = new THREE.ShaderMaterial({
                     uniforms: {
-                        pointTexture: { value: new THREE.TextureLoader().load('https://z2586300277.github.io/three-editor/dist/files/channels/snow.png') },
+                        pointTexture: { value: new THREE.TextureLoader().load('https://geosyntax.github.io/threejs-scene-assets/three-editor/dist/files/channels/snow.png') },
                         color: { value: new THREE.Color(params.color) }
                     },
                     vertexShader: `

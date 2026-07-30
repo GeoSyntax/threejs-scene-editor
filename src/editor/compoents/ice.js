@@ -6,10 +6,10 @@ export default {
     label: 'ice',
     create: function (storage, { scene }) {
         const textureLoader = new THREE.TextureLoader()
-        const crackMap = textureLoader.load(`https://z2586300277.github.io/3d-file-server/` + 'images/shader/cracks.png')
+        const crackMap = textureLoader.load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + 'images/shader/cracks.png')
         crackMap.wrapS = THREE.RepeatWrapping
         crackMap.wrapT = THREE.RepeatWrapping
-        const perlinMap = textureLoader.load(`https://z2586300277.github.io/3d-file-server/` + 'images/shader/smokeMap.png')
+        const perlinMap = textureLoader.load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + 'images/shader/smokeMap.png')
         perlinMap.wrapS = THREE.RepeatWrapping
         perlinMap.wrapT = THREE.RepeatWrapping
         const groundMaterial = new THREE.ShaderMaterial({

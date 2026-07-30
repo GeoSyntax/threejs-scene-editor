@@ -6,7 +6,7 @@ export default {
         // 创建平面几何体
         const geometry = new THREE.PlaneGeometry(2, 2);
 
-        const texture = new THREE.TextureLoader().load(`https://z2586300277.github.io/3d-file-server/` + 'images/channels/wave.png')
+        const texture = new THREE.TextureLoader().load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + 'images/channels/wave.png')
         texture.wrapS = THREE.RepeatWrapping
         texture.wrapT = THREE.RepeatWrapping
 

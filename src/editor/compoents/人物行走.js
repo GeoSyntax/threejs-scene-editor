@@ -12,7 +12,7 @@ export default {
 
         const group = new THREE.Group()
 
-        const modelUrl = storage?.url || 'https://z2586300277.github.io/3d-file-server/files/model/Soldier.glb'
+        const modelUrl = storage?.url || 'https://geosyntax.github.io/threejs-scene-assets/3d-file-server/files/model/Soldier.glb'
         group.url = modelUrl
 
         // 地面网格
@@ -140,5 +140,5 @@ export default {
 
 /**
  * 名称: 点击第三人称移动
- * 作者: 优雅永不过时 https://z2586300277.github.io/
+ * Original implementation attribution is documented in the repository history.
  */

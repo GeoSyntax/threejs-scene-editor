@@ -8,7 +8,7 @@ const initParameters = {
     speed: 0.05,         // 下落速度
     speedVariation: 0.1, // 速度变化
     opacity: 0.8,        // 透明度
-    texturePrefix: 'https://z2586300277.github.io/3d-file-server/threeExamples/application/codeCloud/',
+    texturePrefix: 'https://geosyntax.github.io/threejs-scene-assets/3d-file-server/threeExamples/application/codeCloud/',
     randomInterval: 100  // 符号随机变化间隔(ms)
 };
 

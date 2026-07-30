@@ -39,6 +39,15 @@ pnpm preview
 
 生产构建输出到 `docs/`，可直接用于 GitHub Pages。
 
+## Static assets
+
+The interview build loads public models, textures, skyboxes, and media from
+the companion [threejs-scene-assets](https://github.com/GeoSyntax/threejs-scene-assets)
+GitHub Pages site. Its source manifest records the upstream revision and
+SHA-256 checksum for each mirrored file. The Draco decoder remains in this
+repository's `public/draco/` directory so the editor can load it from the
+same origin.
+
 ## 工程结构
 
 ```text

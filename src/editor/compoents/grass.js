@@ -9,7 +9,7 @@ const initParameters = {
     bladeHeightVariation: 0.6,
     bladeVertexCount: 5,
     bladeTipOffset: 0.1,
-    cloudTextureUrl: 'https://z2586300277.github.io/3d-file-server/threeExamples/shader/cloud.jpg',
+    cloudTextureUrl: 'https://geosyntax.github.io/threejs-scene-assets/3d-file-server/threeExamples/shader/cloud.jpg',
     offsetX: 0.5,
     offsetY: 0.3,
     groundColor: 0x33994d

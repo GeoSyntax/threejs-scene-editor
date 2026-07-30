@@ -64,7 +64,7 @@ export default {
         group.add(infoPanel);
 
         new GLTFLoader().load(
-            'https://z2586300277.github.io/3d-file-server/models/glb/monkey.glb',
+            'https://geosyntax.github.io/threejs-scene-assets/3d-file-server/models/glb/monkey.glb',
             gltf => {
                 gltf.scene.name = '猴头'
                 gltf.scene.isEvent = true

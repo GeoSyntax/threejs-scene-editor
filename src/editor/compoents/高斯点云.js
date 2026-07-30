@@ -12,7 +12,7 @@ export default {
             scene.add(scene.spark);
         }
 
-        const params = { url: `https://z2586300277.github.io/3d-file-server/` + 'other/deskFlower.ksplat' }
+        const params = { url: `https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + 'other/deskFlower.ksplat' }
         if (storage?.url) {
             params.url = storage.url;
         }

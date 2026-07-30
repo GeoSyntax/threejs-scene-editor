@@ -22,7 +22,7 @@ export default {
         const ring2 = [];
         const particles = [];
 
-        const _url = `https://z2586300277.github.io/3d-file-server/` + 'threeExamples/application/magicCircle/';
+        const _url = `https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + 'threeExamples/application/magicCircle/';
         const point1Texture = new THREE.TextureLoader().load(_url + 'point1.png');
         const point2Texture = new THREE.TextureLoader().load(_url + 'point2.png');
         const point3Texture = new THREE.TextureLoader().load(_url + 'point3.png');

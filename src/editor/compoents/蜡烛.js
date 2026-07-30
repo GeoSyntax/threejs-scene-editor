@@ -178,7 +178,7 @@ function create(_, { scene }) {
   const baseGeo = new THREE.CylinderGeometry(2.5, 2.5, 0.2, 48);
   baseGeo.translate(0, -0.1, 0);
   const baseMat = new THREE.MeshStandardMaterial({
-    map: new THREE.TextureLoader().load('https://z2586300277.github.io/3d-file-server/images/map/diban.jpg'),
+    map: new THREE.TextureLoader().load('https://geosyntax.github.io/threejs-scene-assets/3d-file-server/images/map/diban.jpg'),
     metalness: 0,
     roughness: 0.75
   });

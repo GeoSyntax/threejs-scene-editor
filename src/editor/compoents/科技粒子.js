@@ -38,8 +38,8 @@ const create = (_, { scene }) => {
     const pointsMaterial = new THREE.PointsMaterial({
         color: 0x409eff,
         size: 0.4,
-        map: new THREE.TextureLoader().load(`https://z2586300277.github.io/3d-file-server/` + 'images/texture/circle.png'),
-        alphaMap: new THREE.TextureLoader().load(`https://z2586300277.github.io/3d-file-server/` + 'images/texture/circle.png'),
+        map: new THREE.TextureLoader().load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + 'images/texture/circle.png'),
+        alphaMap: new THREE.TextureLoader().load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + 'images/texture/circle.png'),
         transparent: true,
         depthWrite: false,
         blending: THREE.AdditiveBlending,
@@ -49,7 +49,7 @@ const create = (_, { scene }) => {
     pointsMaterial.onBeforeCompile = ((shader) => {
 
         shader.uniforms.uTime = uTime
-        shader.uniforms.uPerlinTexture = { value: new THREE.TextureLoader().load(`https://z2586300277.github.io/3d-file-server/` + 'images/texture/noise.png') };
+        shader.uniforms.uPerlinTexture = { value: new THREE.TextureLoader().load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + 'images/texture/noise.png') };
         shader.uniforms.baseColor1 = { value: new THREE.Color(0x90EE90) };
         shader.uniforms.baseColor2 = { value: new THREE.Color(0xFFA500) };
         shader.uniforms.baseColor3 = { value: new THREE.Color(0x9B30FF) };

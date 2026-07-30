@@ -10,7 +10,7 @@ export default {
     // 只针对必要初始传参
     initParameters: {
 
-        url: 'https://z2586300277.github.io/3d-file-server/images/channels/lightMap.png',
+        url: 'https://geosyntax.github.io/threejs-scene-assets/3d-file-server/images/channels/lightMap.png',
 
         size: 0.25,
 

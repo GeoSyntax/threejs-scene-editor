@@ -135,11 +135,11 @@ const selectedSet = ref('蓝天')
 const datalist = reactive([
     {
         name: '蓝天',
-        url: 'https://z2586300277.github.io/three-editor/dist/files/scene/skyBox0/'
+        url: 'https://geosyntax.github.io/threejs-scene-assets/three-editor/dist/files/scene/skyBox0/'
     },
     {
         name: '森林',
-        url: 'https://z2586300277.github.io/three-editor/dist/files/scene/skyBox8/'
+        url: 'https://geosyntax.github.io/threejs-scene-assets/three-editor/dist/files/scene/skyBox8/'
     },
     { name: '清除', url: '' }
 ])

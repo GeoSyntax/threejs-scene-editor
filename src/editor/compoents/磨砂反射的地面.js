@@ -316,8 +316,8 @@ async function create(_, { scene, renderer, camera }) {
         mixContrast: 1,
         mirror: 1,
         parameters: {
-            roughnessMap: new THREE.TextureLoader().load(`https://z2586300277.github.io/3d-file-server/` + "images/drei/roughness.jpg"),
-            normalMap: new THREE.TextureLoader().load(`https://z2586300277.github.io/3d-file-server/` + "images/drei/normal.jpg"),
+            roughnessMap: new THREE.TextureLoader().load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + "images/drei/roughness.jpg"),
+            normalMap: new THREE.TextureLoader().load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + "images/drei/normal.jpg"),
             normalScale: new THREE.Vector2(1, 1)
         }
     })

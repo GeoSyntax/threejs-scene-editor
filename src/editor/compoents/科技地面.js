@@ -24,7 +24,7 @@ export default {
         const group = new THREE.Group();
 
         // 创建海洋纹理地面
-        const oceanTexture = new THREE.TextureLoader().load(`https://z2586300277.github.io/3d-file-server/` + "/images/bluebg.png")
+        const oceanTexture = new THREE.TextureLoader().load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + "images/bluebg.png")
         const floorGeometry = new THREE.PlaneGeometry(20, 20)
         oceanTexture.colorSpace = THREE.SRGBColorSpace
         oceanTexture.wrapS = THREE.RepeatWrapping
@@ -245,7 +245,4 @@ export default {
 
 /**
  * title: TachnologyFloor
- * author: flowers-10 https://github.com/flowers-10
- * refer: https://three-auto.vercel.app/?tab=floor 
- * improver: Elegant https://z2586300277.github.io/ 
  */

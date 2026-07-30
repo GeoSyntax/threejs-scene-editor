@@ -9,7 +9,7 @@ export default {
 
         const model = await new Promise(
             resolve => new GLTFLoader().load(
-                'https://z2586300277.github.io/3d-file-server/models/lou.glb',
+                'https://geosyntax.github.io/threejs-scene-assets/3d-file-server/models/lou.glb',
                 gltf => (gltf.scene.animations = gltf.animations, resolve(gltf.scene))
             )
         )

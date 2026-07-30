@@ -239,7 +239,7 @@ async function create(_, { scene }) {
         const { radius, segments, color, radialSegments } = options
         
         // 创建流动贴图
-        const map = new THREE.TextureLoader().load(`https://z2586300277.github.io/3d-file-server/images/texture/flyLine1.png`)
+        const map = new THREE.TextureLoader().load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/images/texture/flyLine1.png`)
         map.wrapS = THREE.RepeatWrapping
         map.wrapT = THREE.RepeatWrapping
         map.repeat.set(5, 2)

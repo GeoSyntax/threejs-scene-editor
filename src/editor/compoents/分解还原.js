@@ -5,9 +5,9 @@ import { DRACOLoader } from 'three/examples/jsm/loaders/DRACOLoader.js'
 async function create(_, { scene }) {
     const loader = new GLTFLoader();
     const dracoLoader = new DRACOLoader();
-    dracoLoader.setDecoderPath('https://z2586300277.github.io/three-editor/dist/draco/')
+    dracoLoader.setDecoderPath(`${import.meta.env.BASE_URL}draco/`)
     loader.setDRACOLoader(dracoLoader);
-    const gltf = await loader.loadAsync('https://z2586300277.github.io/3d-file-server/files/model/Fox.glb');
+    const gltf = await loader.loadAsync('https://geosyntax.github.io/threejs-scene-assets/3d-file-server/files/model/Fox.glb');
     
     const group = new THREE.Group();
     const modelBox = new THREE.Box3().setFromObject(gltf.scene);

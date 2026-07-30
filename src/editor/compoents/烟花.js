@@ -19,14 +19,14 @@ export default {
         const textureLoader = new THREE.TextureLoader();
 
         const textures = [
-            textureLoader.load(`https://z2586300277.github.io/3d-file-server/` + "threeExamples/particle/particleFire/1.png"),
-            textureLoader.load(`https://z2586300277.github.io/3d-file-server/` + "threeExamples/particle/particleFire/10.png"),
-            textureLoader.load(`https://z2586300277.github.io/3d-file-server/` + "threeExamples/particle/particleFire/3.png"),
-            textureLoader.load(`https://z2586300277.github.io/3d-file-server/` + "threeExamples/particle/particleFire/4.png"),
-            textureLoader.load(`https://z2586300277.github.io/3d-file-server/` + "threeExamples/particle/particleFire/5.png"),
-            textureLoader.load(`https://z2586300277.github.io/3d-file-server/` + "threeExamples/particle/particleFire/6.png"),
-            textureLoader.load(`https://z2586300277.github.io/3d-file-server/` + "threeExamples/particle/particleFire/7.png"),
-            textureLoader.load(`https://z2586300277.github.io/3d-file-server/` + "threeExamples/particle/particleFire/8.png"),
+            textureLoader.load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + "threeExamples/particle/particleFire/1.png"),
+            textureLoader.load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + "threeExamples/particle/particleFire/10.png"),
+            textureLoader.load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + "threeExamples/particle/particleFire/3.png"),
+            textureLoader.load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + "threeExamples/particle/particleFire/4.png"),
+            textureLoader.load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + "threeExamples/particle/particleFire/5.png"),
+            textureLoader.load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + "threeExamples/particle/particleFire/6.png"),
+            textureLoader.load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + "threeExamples/particle/particleFire/7.png"),
+            textureLoader.load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + "threeExamples/particle/particleFire/8.png"),
         ];
 
                 const group = new THREE.Group();
@@ -261,5 +261,4 @@ export default {
 
 /**
  * title: Fire
- * author: FFMMCC https://coderfmc.github.io/three.js-demo/fmc-web-3d/
  */

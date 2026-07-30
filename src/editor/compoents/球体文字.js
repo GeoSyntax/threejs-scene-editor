@@ -57,7 +57,7 @@ export default {
         // 创建球体网格
         const sphere = new THREE.Mesh(geometry, material);
 
-        const font = await new Promise((resolve) => new FontLoader().load('https://z2586300277.github.io/three-editor/dist/files/font/cn1.json', (f) => resolve(f)))
+        const font = await new Promise((resolve) => new FontLoader().load('https://geosyntax.github.io/threejs-scene-assets/three-editor/dist/files/font/cn1.json', (f) => resolve(f)))
 
         const totalCount = positions.length;
 

@@ -49,7 +49,7 @@ export default {
         // 加载云朵纹理
         const loader = new THREE.TextureLoader();
         const cloudTexture = await loader.loadAsync(
-            `https://z2586300277.github.io/3d-file-server/` + 'images/channels/cloud.png'
+            `https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + 'images/channels/cloud.png'
         );
 
         // 创建几何体和材质
@@ -96,5 +96,4 @@ export default {
 
 /**
  * title: Cloud Shader
- * author: wuyifan0203 https://github.com/wuyifan0203
  */

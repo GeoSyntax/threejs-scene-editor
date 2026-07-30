@@ -74,7 +74,7 @@ export default {
         container.appendChild(imgContainer);
         
         const img = document.createElement("img");
-        img.src = storage?.imgSrc || `${import.meta.env.BASE_URL}site.png`;
+        img.src = storage?.imgSrc || `${import.meta.env.BASE_URL}scene-editor-mark.png`;
         img.style.width = "100%";
         img.style.height = "100%";
         img.style.objectFit = "cover";

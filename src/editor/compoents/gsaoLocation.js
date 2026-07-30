@@ -10,7 +10,7 @@ export default {
         const group = new THREE.Group();
 
         const loader = new GLTFLoader();
-        const model = await loader.loadAsync('https://z2586300277.github.io/3d-file-server/models/uav.glb');
+        const model = await loader.loadAsync('https://geosyntax.github.io/threejs-scene-assets/3d-file-server/models/uav.glb');
         const mesh = model.scene;
 
         // 生成5-10 的随机整数

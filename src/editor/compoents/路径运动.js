@@ -13,14 +13,14 @@ export default {
         // 调用window.输入框获取用户输入的URL
         let url = ''
         if (storage?.url) url = storage.url
-        else url = window.prompt('请输入模型的URL', 'https://z2586300277.github.io/three-cesium-examples/files/model/car.glb')
+        else url = window.prompt('请输入模型的URL', 'https://geosyntax.github.io/threejs-scene-assets/three-cesium-examples/files/model/car.glb')
         if (!url) return
 
         const group = new THREE.Group()
         group.url = url
 
         const dracoLoader = new DRACOLoader()
-        dracoLoader.setDecoderPath('https://z2586300277.github.io/three-editor/dist/draco/')
+        dracoLoader.setDecoderPath(`${import.meta.env.BASE_URL}draco/`)
         const gltf = await new GLTFLoader().setDRACOLoader(dracoLoader).loadAsync(url)
         group.add(gltf.scene)
 

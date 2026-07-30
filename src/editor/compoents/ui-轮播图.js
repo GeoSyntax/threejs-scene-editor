@@ -12,10 +12,11 @@ export default {
         const CarouselComponent = {
             render() {
 
+                const projectMark = `${import.meta.env.BASE_URL}scene-editor-mark.png`;
                 const slides = [
-                    { name: 'Three.js 场景编辑器', url: `${import.meta.env.BASE_URL}site.png` },
-                    { name: '低代码编辑器', url: 'https://z2586300277.github.io/3d-file-server/images/editor.jpg' },
-                    { name: '开源案例', url: 'https://z2586300277.github.io/3d-file-server/images/threeCesiumExamples.jpg' },
+                    { name: 'Three.js 场景编辑器', url: projectMark },
+                    { name: '可视化场景搭建', url: projectMark },
+                    { name: '组件化效果库', url: projectMark },
                 ];
                 return h(ElCarousel, {
                     style: {

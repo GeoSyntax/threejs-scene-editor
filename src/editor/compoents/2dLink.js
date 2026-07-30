@@ -15,7 +15,7 @@ export default {
             bold: 'normal',
             editMode: false,
             url: storage?.url || window.location.origin,
-            imgSrc: storage?.imgSrc || `${import.meta.env.BASE_URL}site.png`
+            imgSrc: storage?.imgSrc || `${import.meta.env.BASE_URL}scene-editor-mark.png`
         };
         
         // 创建根容器

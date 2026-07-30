@@ -12,12 +12,12 @@ export default {
 
         const loader = new GLTFLoader();
         const dracoLoader = new DRACOLoader();
-        dracoLoader.setDecoderPath('https://z2586300277.github.io/three-editor/dist/draco/')
+        dracoLoader.setDecoderPath(`${import.meta.env.BASE_URL}draco/`)
         loader.setDRACOLoader(dracoLoader);
 
         return new Promise(resolve => {
 
-            loader.load('https://z2586300277.github.io/3d-file-server/models/room/dining_room.glb', (gltf) => {
+            loader.load('https://geosyntax.github.io/threejs-scene-assets/3d-file-server/models/room/dining_room.glb', (gltf) => {
                 const model = gltf.scene;
 
                 const cubeRenderTarget = new THREE.WebGLCubeRenderTarget(512, {

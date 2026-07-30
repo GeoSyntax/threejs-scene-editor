@@ -132,11 +132,11 @@ export default {
         };
 
         const textures = {
-            earthMap: new THREE.TextureLoader().load(`https://z2586300277.github.io/3d-file-server/` + 'threeExamples/shader/earth1.jpg'),
-            starSprite: new THREE.TextureLoader().load(`https://z2586300277.github.io/3d-file-server/` + 'threeExamples/particle/particleEarth/circle.png'),
-            colorMap: new THREE.TextureLoader().load(`https://z2586300277.github.io/3d-file-server/` + 'threeExamples/particle/particleEarth/04_rainbow1k.jpg'),
-            elevMap: new THREE.TextureLoader().load(`https://z2586300277.github.io/3d-file-server/` + 'threeExamples/particle/particleEarth/01_earthbump1k.jpg'),
-            alphaMap: new THREE.TextureLoader().load(`https://z2586300277.github.io/3d-file-server/` + 'threeExamples/particle/particleEarth/02_earthspec1k.jpg'),
+            earthMap: new THREE.TextureLoader().load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + 'threeExamples/shader/earth1.jpg'),
+            starSprite: new THREE.TextureLoader().load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + 'threeExamples/particle/particleEarth/circle.png'),
+            colorMap: new THREE.TextureLoader().load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + 'threeExamples/particle/particleEarth/04_rainbow1k.jpg'),
+            elevMap: new THREE.TextureLoader().load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + 'threeExamples/particle/particleEarth/01_earthbump1k.jpg'),
+            alphaMap: new THREE.TextureLoader().load(`https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + 'threeExamples/particle/particleEarth/02_earthspec1k.jpg'),
         };
 
 

@@ -10,7 +10,7 @@ export default {
     defaultConfig: {
         title: '热点配置' + Math.floor(Math.random() * 100),
         description: '这就是三维编辑器的热点配置组件, 在热点列表点击编辑即可修改内容。',
-        mediaUrl: 'https://z2586300277.github.io/3d-file-server/images/editor.jpg',
+        mediaUrl: `${import.meta.env.BASE_URL}scene-editor-mark.png`,
         mediaType: 'image',
         cardWidth: 260,
         cardHeight: null, // null为自适应

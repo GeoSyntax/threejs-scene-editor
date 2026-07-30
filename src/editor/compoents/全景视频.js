@@ -10,7 +10,7 @@ export default {
 
         const video = document.createElement('video')
         video.crossOrigin = 'anonymous'
-        video.src = `https://z2586300277.github.io/3d-file-server/` + 'video/vr.mp4'
+        video.src = `https://geosyntax.github.io/threejs-scene-assets/3d-file-server/` + 'video/vr.mp4'
 
         if (storage?.src) {
             video.src = storage.src;
